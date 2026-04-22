@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>感谢｜作品集</title>
+    <meta name="description" content="感谢阅读，期待交流。" />
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="../index.html" aria-label="返回首页">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Portfolio</span>
+        </a>
+        <nav class="nav" aria-label="站点导航">
+          <a href="../index.html#projects">项目</a>
+          <a href="./about.html">个人简介</a>
+          <a href="#contact">联系</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="reveal">
+            <div class="kicker"><b>Meet New Friend</b>｜Thank You</div>
+            <h1>感谢你读到这里。</h1>
+            <p class="lede">
+              非常感谢你愿意花时间阅读这份作品集。希望看完后也愿意聊一聊，我是小张同学，期待你的回复，也期待认识你。
+            </p>
+            <div id="contact" class="meta">
+              <div class="chip">
+                <div class="label">手机</div>
+                <div class="value">13702221119</div>
+              </div>
+              <div class="chip">
+                <div class="label">邮箱</div>
+                <div class="value">1819827545@qq.com</div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <a class="btn" href="../index.html#projects">查看项目</a>
+              <a class="btn" href="./about.html">个人简介</a>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <img src="../assets/thanks.png" alt="感谢页（PDF 转图）" loading="eager" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div class="small">© <span id="y"></span> Portfolio</div>
+        <div class="small" style="text-align: right">
+          <a class="btn" href="../index.html">返回首页</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

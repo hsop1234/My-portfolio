@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能家居 App 2.0｜案例</title>
+    <meta name="description" content="智能家居 App 2.0 体验升级案例页。" />
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="../index.html" aria-label="返回首页">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Portfolio</span>
+        </a>
+        <nav class="nav" aria-label="案例导航">
+          <a href="#top">首屏</a>
+          <a href="#problem">问题与目标</a>
+          <a href="#insights">研究与洞察</a>
+          <a href="#ideation">方案推演</a>
+          <a href="#design">最终设计</a>
+          <a href="#impact">成果</a>
+          <a href="#retro">反思</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="reveal">
+            <div class="kicker"><b>智能家居 App</b>｜2.0 体验升级</div>
+            <h1>面向任务的流程重构，让控制更顺手。</h1>
+            <p class="lede">
+              IoT 任务驱动型 UI。围绕核心任务流（添加设备、房间管理、联动/场景、日常控制）进行体验升级，以更清晰的结构与更一致的交互降低学习成本并提升效率。
+            </p>
+            <div class="meta">
+              <div class="chip">
+                <div class="label">时间</div>
+                <div class="value">04～20</div>
+              </div>
+              <div class="chip">
+                <div class="label">角色</div>
+                <div class="value">用研 / 交互 / UI</div>
+              </div>
+              <div class="chip">
+                <div class="label">交付物</div>
+                <div class="value">用户研究要点、任务流重构、关键页面原型、视觉与组件规范</div>
+              </div>
+              <div class="chip">
+                <div class="label">项目类型</div>
+                <div class="value">IoT App / 任务驱动</div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <a class="btn" href="../index.html#projects">返回项目列表</a>
+              <a class="btn" href="#design">跳到最终设计</a>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <div class="ph">
+              <div class="ph-inner">
+                <p class="ph-title">核心任务页展示（替换为主界面截图/动图）</p>
+                <p class="ph-sub">建议：放“首页/设备控制/场景联动”的真实截图或 6-10s 动图。</p>
+                <div class="tag">Key screens</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="problem" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>问题与目标</h2>
+            <p>把“任务驱动”作为评估标准：是否能更快完成任务、是否更少出错、是否更易理解。</p>
+          </div>
+          <div class="content-grid">
+            <div class="card reveal">
+              <div class="kicker"><b>核心问题</b></div>
+              <ul class="bullets">
+                <li>关键任务路径不连续：添加/控制/联动被分散，找入口成本高</li>
+                <li>信息层级不一致：同类组件在不同场景表现不统一，增加认知负担</li>
+                <li>状态反馈不足：设备状态、执行结果、异常原因不够明确</li>
+              </ul>
+            </div>
+            <div class="card reveal">
+              <div class="kicker"><b>项目目标</b></div>
+              <ul class="bullets">
+                <li>重构核心任务流，减少步骤与回跳</li>
+                <li>统一交互与视觉规则，降低学习成本</li>
+                <li>强化状态与异常反馈，让控制更“可预测”</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="insights" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>研究与洞察</h2>
+            <p>建议用 2-3 张“问题证据图”呈现洞察：访谈摘录/可用性测试记录/埋点现状等。</p>
+          </div>
+          <div class="gallery">
+            <div class="media g reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">用户任务地图（替换为任务拆解图）</p>
+                  <p class="ph-sub">列出高频任务、关键痛点与优先级。</p>
+                  <div class="tag">Task map</div>
+                </div>
+              </div>
+            </div>
+            <div class="media g reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">问题证据（替换为截图+标注）</p>
+                  <p class="ph-sub">用“原界面截图 + 标注”快速说明问题在哪里。</p>
+                  <div class="tag">Evidence</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="content-grid" style="margin-top: 16px">
+            <div class="card reveal">
+              <div class="kicker"><b>关键洞察（示例写法，可替换）</b></div>
+              <ul class="bullets">
+                <li>用户并不关心“功能列表”，更关心“能否快速完成日常控制”</li>
+                <li>同一套控制规则跨设备复用能显著减少学习成本</li>
+                <li>明确的状态与异常提示，是建立“可控感”的关键</li>
+              </ul>
+            </div>
+            <div class="media reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">优先级矩阵（替换为评估表）</p>
+                  <p class="ph-sub">建议：按影响/成本/覆盖人群排序，展示决策依据。</p>
+                  <div class="tag">Prioritization</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ideation" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>方案推演</h2>
+            <p>从流程到界面：任务流、信息架构、组件规则、异常策略。</p>
+          </div>
+          <div class="gallery">
+            <div class="media g wide reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">任务流重构（替换为流程对比）</p>
+                  <p class="ph-sub">建议：用“旧流程 vs 新流程”对比，突出减少步骤与回跳点。</p>
+                  <div class="tag">Flow redesign</div>
+                </div>
+              </div>
+            </div>
+            <div class="media g reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">信息层级与布局（替换为线框图）</p>
+                  <p class="ph-sub">重点：关键操作放在更接近手指的区域、模块可扫读。</p>
+                  <div class="tag">Wireframes</div>
+                </div>
+              </div>
+            </div>
+            <div class="media g reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">异常与反馈策略（替换为状态图）</p>
+                  <p class="ph-sub">包括：加载、离线、失败、权限、设备不可用等。</p>
+                  <div class="tag">States</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="design" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>最终设计展示</h2>
+            <p>建议：放“关键页面 + 组件规范 + 交互动图”，保证读者一眼看懂升级点。</p>
+          </div>
+          <div class="gallery">
+            <div class="media g wide reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">关键页面拼贴（替换为最终截图）</p>
+                  <p class="ph-sub">例如：首页、设备控制、房间管理、场景联动、个人中心。</p>
+                  <div class="tag">Final UI</div>
+                </div>
+              </div>
+            </div>
+            <div class="media g reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">组件与规范（替换为组件库图）</p>
+                  <p class="ph-sub">控制组件、卡片、列表、弹窗、底部面板等。</p>
+                  <div class="tag">Components</div>
+                </div>
+              </div>
+            </div>
+            <div class="media g reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">交互动图（替换为 GIF）</p>
+                  <p class="ph-sub">动效克制：过渡、反馈、层级变化清晰即可。</p>
+                  <div class="tag">Motion</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="impact" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>项目成果</h2>
+            <p>以“效率/理解/错误率/满意度”的维度描述成果，配合截图或数据更有说服力。</p>
+          </div>
+          <div class="content-grid">
+            <div class="card reveal">
+              <div class="kicker"><b>成果（可替换为真实数据）</b></div>
+              <ul class="bullets">
+                <li>核心任务路径更短、更连贯，减少寻找入口与回跳</li>
+                <li>交互规则统一，跨设备学习成本更低</li>
+                <li>状态与异常反馈更清晰，控制更可预测</li>
+              </ul>
+            </div>
+            <div class="media reveal">
+              <div class="ph">
+                <div class="ph-inner">
+                  <p class="ph-title">对比图（可选）</p>
+                  <p class="ph-sub">用 1 张图说明“升级前后”的关键差异点。</p>
+                  <div class="tag">Before / After</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="retro" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>反思总结</h2>
+            <p>强调方法论：任务驱动、统一规则、状态系统、可扩展性。</p>
+          </div>
+          <div class="content-grid">
+            <div class="card reveal">
+              <ul class="bullets">
+                <li>IoT 场景下“状态系统”比“视觉炫技”更重要，优先保证可理解与可预期</li>
+                <li>统一交互规则需要在“设备差异”与“通用性”之间做平衡，提前定义边界</li>
+                <li>升级项目要关注迁移成本：让老用户也能无痛适应新结构</li>
+              </ul>
+            </div>
+            <div class="card reveal">
+              <div class="kicker"><b>下一步（可选）</b></div>
+              <ul class="bullets">
+                <li>补充可用性测试与上线后数据回收，持续迭代核心任务效率</li>
+                <li>沉淀组件与状态规范，支持更多设备类型接入</li>
+              </ul>
+              <div class="btn-row">
+                <a class="btn" href="../index.html#projects">返回项目列表</a>
+                <a class="btn" href="./thanks.html">联系我</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div class="small">© <span id="y"></span> Portfolio</div>
+        <div class="small" style="text-align: right">
+          <a class="btn" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
